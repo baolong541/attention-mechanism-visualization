@@ -1,0 +1,70 @@
+{
+  "package": "attention_circle_pack_v2",
+  "files": [
+    {
+      "path": "animation/layers_H02_F01a_F02a_24layers.gif",
+      "bytes": 2931056,
+      "sha256": "ed85240c9fb1b34c1e0fcc86c0c7dde54c6c54dcd4b1930ca8d5ed309d303feb"
+    },
+    {
+      "path": "animation/layers_H02_F01a_F02a_poster_L12.png",
+      "bytes": 139751,
+      "sha256": "24db6dd5b1c8697d28ee7e60bd532b7ca97f416b42f87bed8b1b54d89b266f64"
+    },
+    {
+      "path": "attention_atlas.html",
+      "bytes": 16500479,
+      "sha256": "d2c11976d671a39affc05d0b2617d18fd4e3788063dff0519e40684bc41207c2"
+    },
+    {
+      "path": "figures/01_hero_F01a_L12_H02.png",
+      "bytes": 239978,
+      "sha256": "6a528e97b4b7070b8951f59e7c108e82ab9d0ac0d2facf3c3669dc76feb74b56"
+    },
+    {
+      "path": "figures/02_pair_he_she_F01a_F02a_L12_H02.png",
+      "bytes": 208441,
+      "sha256": "96c4815d5f395e390c904bd3676ceead926f27962be6a2d56e77572388c5923a"
+    },
+    {
+      "path": "figures/03_top5_F01a_L12_H02.png",
+      "bytes": 166698,
+      "sha256": "29e5c066a1367cee335592ea912e1bfc77164b43788138e9806e8a087d496309"
+    },
+    {
+      "path": "figures/04_multihead_F01a_L12_pronoun_rows.png",
+      "bytes": 302314,
+      "sha256": "6a872e47c6909af99060da311458d5ca97738d152ed2c3fadda53b1dd3d93c8d"
+    },
+    {
+      "path": "figures/05_head_scatter_distance_entropy.png",
+      "bytes": 306486,
+      "sha256": "165265ca0fd9e7c211737c1554b163e0dbbf37fd71568ece97e1e26587a90f2d"
+    },
+    {
+      "path": "figures/06_sink_24x14_heatmap.png",
+      "bytes": 309566,
+      "sha256": "0458ffb66501e06cff89fe46b36ac77741be5e6d395b1d128de3c9dacb0fcd4f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4000,
+      "sha256": "3504a7dcd443b676dab71631061173c505fd13a64919b9f80ef480d6e292a5a2"
+    },
+    {
+      "path": "records/quality_checks.json",
+      "bytes": 1001,
+      "sha256": "87e69cdeec5847e0b432d255b64add953d8e30e02811282006578217badce35d"
+    },
+    {
+      "path": "records/selection_decisions.csv",
+      "bytes": 1017,
+      "sha256": "ea8525bffac2b46b014adb62ede18aef8e27871b75cf3c982f4a73395a729dd2"
+    },
+    {
+      "path": "records/selection_log_all336.csv",
+      "bytes": 37167,
+      "sha256": "037b4165c1db05310db60e75d84e2f126096181693476f19d3db4cda3594fbcd"
+    }
+  ]
+}

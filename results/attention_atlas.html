@@ -24,6 +24,56 @@
   --shadow:0 18px 48px rgba(25,48,78,.09),0 2px 6px rgba(25,48,78,.04);
 }
 *{box-sizing:border-box}
+section.landing{display:none}
+body.landing{background:#f7f3f0}
+body.landing .landing{display:block}
+body.landing .app-header,body.landing .tabbar,body.landing main,body.landing .float-tip{display:none}
+.landing-shell{width:min(1280px,calc(100% - 48px));margin:0 auto;padding:42px 0 60px}
+.landing-top{display:flex;align-items:center;justify-content:space-between;color:#7b2735;font-weight:800;letter-spacing:.12em;font-size:13px;margin-bottom:26px}
+.landing-top span:last-child{color:#9b8b8e;font-weight:600}
+.landing-hero{text-align:center;padding:18px 0 34px}
+.landing-hero h1{font-size:58px;line-height:1.2;letter-spacing:-.045em;font-weight:900;color:#132a44;margin:0}
+.landing-hero h1 em{font-style:normal;color:#8e1f34}
+.landing-hero p{font-size:20px;color:#667688;margin:14px auto 0;max-width:760px;line-height:1.75}
+.landing-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:stretch}
+.landing-card{background:#fff;border:1px solid #e6d9d9;border-radius:26px;box-shadow:0 22px 54px rgba(68,37,43,.09);padding:30px}
+.landing-card h2{margin:0 0 6px;font-size:25px;color:#182f4b}
+.landing-card .hint{font-size:14px;color:#7a899a;line-height:1.75;margin-bottom:19px}
+.upload-zone{border:2px dashed #d9bfc5;background:#fffaf9;border-radius:19px;padding:29px 24px;text-align:center;transition:.16s ease}
+.upload-zone.drag{border-color:#8e1f34;background:#fff1f1;box-shadow:inset 0 0 0 3px rgba(142,31,52,.06)}
+.upload-icon{width:52px;height:52px;border-radius:15px;background:#fff0ee;color:#8e1f34;display:inline-flex;align-items:center;justify-content:center;font-size:27px;font-weight:800;margin-bottom:10px}
+.upload-zone b{display:block;font-size:19px;color:#18304d}
+.upload-zone small{display:block;color:#8492a3;font-size:13px;margin-top:5px}
+.upload-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.btn{appearance:none;border:1px solid #d6c2c6;background:#fff;color:#7f2334;border-radius:11px;padding:10px 17px;font-weight:800;font-size:14px;cursor:pointer;transition:.15s ease}
+.btn:hover{border-color:#8e1f34;background:#fff7f6;transform:translateY(-1px)}
+.btn.primary{background:#132d4c;color:#fff;border-color:#132d4c}
+.btn.primary:hover{background:#1b3c63}
+.btn.sample{background:#8e1f34;color:#fff;border-color:#8e1f34}
+.btn.sample:hover{background:#a52b42}
+.btn:disabled{opacity:.55;cursor:wait;transform:none}
+input[type=file].hidden-file{display:none}
+.landing-error{margin-top:14px;color:#a62238;background:#fff2f2;border:1px solid #f1c9cd;border-radius:11px;padding:10px 13px;font-size:13px;display:none}
+.landing-msg{margin-top:14px;color:#24605a;background:#effaf7;border:1px solid #bee3dc;border-radius:11px;padding:10px 13px;font-size:13px;display:none}
+.schema{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:17px}
+.schema div{background:#f7f9fb;border:1px solid #e8edf2;border-radius:11px;padding:10px 12px;font-size:12px;color:#687a8e;line-height:1.55}
+.schema code{color:#7f2334;font-weight:800}
+.sample-card{display:flex;flex-direction:column}
+.sample-badge{align-self:flex-start;background:#fff0ee;color:#8e1f34;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;margin-bottom:11px}
+.sample-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 19px}
+.sample-metric{background:#fbf8f7;border:1px solid #eee2e2;border-radius:14px;padding:13px 10px;text-align:center}
+.sample-metric b{display:block;font-family:"Bahnschrift","Segoe UI",sans-serif;font-size:27px;color:#8e1f34;line-height:1.15}
+.sample-metric span{font-size:11px;color:#7d8b9a}
+.sample-note{font-size:13px;color:#77879a;line-height:1.75;margin:0 0 18px}
+.sample-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sample-foot small{font-size:12px;color:#95a1af}
+.landing-steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.landing-step{display:inline-flex;align-items:center;gap:7px;color:#6c7d90;font-size:12px;background:#f7f9fb;border:1px solid #e7edf2;border-radius:999px;padding:6px 11px}
+.landing-step i{width:18px;height:18px;border-radius:50%;background:#fff;border:1px solid #d8e0e8;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;color:#8e1f34;font-size:10px}
+.change-data{margin-left:auto;appearance:none;border:1px solid #e3cdd2;background:#fff8f7;color:#8e1f34;border-radius:9px;padding:7px 11px;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+.change-data:hover{background:#fff0ee;border-color:#c58b96}
+.tab:disabled{opacity:.35;cursor:not-allowed;background:transparent;color:#8a96a3;box-shadow:none}
+@media(max-width:900px){.landing-grid{grid-template-columns:1fr}.landing-hero h1{font-size:42px}}
 html{scroll-behavior:smooth}
 body{
   margin:0;background:
@@ -326,6 +376,58 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
   <div class="loader-sub">全部数据离线内嵌 · 无需网络或 Python 服务</div>
 </div>
 
+<section class="landing" id="landing">
+  <div class="landing-shell">
+    <div class="landing-top"><span>CS100709 · 注意力图谱 / ATTENTION ATLAS</span><span>离线单文件 · 数据不出本机</span></div>
+    <div class="landing-hero">
+      <h1>上传测试结果，<em>生成注意力热力图</em></h1>
+      <p>载入脚本导出的 .npz 注意力矩阵，即可查看单头／多头白→红圆点热力图、Top-5、对照、层间与多头视图。</p>
+    </div>
+    <div class="landing-grid">
+      <div class="landing-card">
+        <h2>导入新的测试结果</h2>
+        <div class="hint">支持与正式结果同格式的 .npz 矩阵文件。可一次选多份，或直接选择包含 matrices/ 的整个结果文件夹；若文件夹同时含 head_scatter.csv，散点与 Sink 视图也会自动更新。</div>
+        <div class="upload-zone" id="uploadZone">
+          <div class="upload-icon">＋</div>
+          <b>选择结果文件或文件夹</b>
+          <small>可多选 .npz；也可直接选结果目录</small>
+          <div class="upload-actions">
+            <button class="btn primary" id="pickFilesBtn">选择 NPZ 文件</button>
+            <button class="btn" id="pickFolderBtn">选择结果文件夹</button>
+          </div>
+        </div>
+        <input type="file" class="hidden-file" id="fileInput" accept=".npz,.csv" multiple>
+        <input type="file" class="hidden-file" id="folderInput" webkitdirectory multiple>
+        <div class="schema">
+          <div>必需数组：<code>attention</code> [24,14,N,N]、<code>token_text</code></div>
+          <div>定位数组：<code>pronoun_positions</code>、<code>sentence_positions</code>；姓名位置可选</div>
+        </div>
+        <div class="landing-msg" id="landingMsg"></div>
+        <div class="landing-error" id="landingError"></div>
+        <div class="landing-steps">
+          <span class="landing-step"><i>1</i>选择文件</span>
+          <span class="landing-step"><i>2</i>浏览器本地解析</span>
+          <span class="landing-step"><i>3</i>自动进入热力图</span>
+        </div>
+      </div>
+      <div class="landing-card sample-card">
+        <span class="sample-badge">默认测试结果示例 · 我们的数据</span>
+        <h2>Qwen2.5-0.5B-Instruct 中文指代实验</h2>
+        <div class="sample-metrics">
+          <div class="sample-metric"><b>4</b><span>可交互核心 prompt</span></div>
+          <div class="sample-metric"><b>96</b><span>提示汇总</span></div>
+          <div class="sample-metric"><b>336</b><span>层头指标</span></div>
+        </div>
+        <p class="sample-note">内置正式结果中的 F01a、F02a、F03a、F04a 全部 24×14 原始权重，以及全量 head_scatter.csv 汇总。无需上传任何文件，点击即可进入完整交互图谱。</p>
+        <div class="sample-foot">
+          <button class="btn sample" id="loadSampleBtn">加载默认示例数据 →</button>
+          <small>离线 · 预计算权重</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <header class="app-header">
   <div class="wrap">
     <div>
@@ -333,7 +435,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
       <h1>注意力图谱<span class="en">Attention Atlas</span></h1>
       <p class="app-sub"><b>Qwen2.5-0.5B-Instruct</b> · 中文指代消解 · 24 层 × 14 头 · eager attention · 原始 softmax 权重</p>
     </div>
-    <div class="head-stats">
+    <div class="head-stats" id="headStats">
       <div class="head-stat"><div class="n">24 × 14</div><div class="l">层 × 查询头</div></div>
       <div class="head-stat"><div class="n">48 句 / 96 提示</div><div class="l">6 情境 × 8 变体 × 2 选项顺序</div></div>
       <div class="head-stat"><div class="n">6 组图</div><div class="l">同一套权重 · 多角度检查</div></div>
@@ -349,6 +451,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
     <button class="tab" data-view="heads"><span class="no">04</span>多头对比</button>
     <button class="tab" data-view="scatter"><span class="no">05</span>头特征散点</button>
     <button class="tab" data-view="sink"><span class="no">06</span>Attention Sink</button>
+    <button class="change-data" id="changeDataBtn" title="返回导入页">更换数据</button>
   </div>
 </nav>
 
@@ -362,7 +465,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
         <h2>单头热力图与指定 token 排行</h2>
         <p class="view-sub">行＝查询 token（正在看谁），列＝键 token（被看谁）。悬停读原始权重，点击任意一行把它设为 Top-5 的查询 token；默认定位到句中的代词。</p>
       </div>
-      <div class="view-note">交互矩阵：F01a–F04a 四个核心对照 prompt<br>全量统计见第 03–06 组图</div>
+      <div class="view-note" id="exViewNote">交互矩阵：F01a–F04a 四个核心对照 prompt<br>全量统计见第 03–06 组图</div>
     </div>
 
     <div class="controls">
@@ -419,7 +522,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
         <h2>他 / 她对照：并排热力图与差值图</h2>
         <p class="view-sub">固定同一层、同一个头，只把原句中的“他”换成“她”。A、B 共用 0–1 的白→红顺序色标；差值图 <b>A − B</b> 使用白中心发散色标，红色代表 A 在该格权重更大，蓝色代表 B 更大。</p>
       </div>
-      <div class="view-note">仅对除代词外逐 token 对齐的输入作差<br>句内 45 token · 原始值不重新归一化</div>
+      <div class="view-note" id="cmpNote">仅对除代词外逐 token 对齐的输入作差<br>句内 45 token · 原始值不重新归一化</div>
     </div>
     <div class="controls">
       <div class="field"><label for="cmpPair">最小对照对</label><select class="select" id="cmpPair" style="min-width:278px"></select></div>
@@ -455,7 +558,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
         <h2>层间对比：6 个深度的注意力快照</h2>
         <p class="view-sub">固定同一句话、同一个头（或同一层的 14 头平均），并排比较第 1、6、12、14、18、24 层。六幅图共享同一色标；主探索页的层滑块可查看其余层。</p>
       </div>
-      <div class="view-note">每幅为句内 45 × 45 的原始子矩阵<br>句外模板 token 不在图内，也未重新归一化</div>
+      <div class="view-note" id="layersNote">每幅为句内 45 × 45 的原始子矩阵<br>句外模板 token 不在图内，也未重新归一化</div>
     </div>
     <div class="controls">
       <div class="field"><label for="lyPrompt">提示 / 句子</label><select class="select" id="lyPrompt" style="min-width:220px"></select></div>
@@ -549,7 +652,7 @@ canvas.hm{display:block;width:100%;height:auto;border-radius:9px}
     </div>
   </section>
 
-  <div class="page-foot">
+  <div class="page-foot" id="pageFoot">
     <span><b>数据｜</b>结果包 results_formal：Qwen2.5-0.5B-Instruct，eager attention；48 句基础提示 × 2 种选项顺序＝96 次提示。第 01–04 组交互矩阵内嵌 F01a–F04a 四个核心 a 提示的完整 24×14 原始权重（sqrt 映射的 16 位量化后 gzip 内嵌，仅供显示，最大绝对量化误差约 1.6×10⁻⁵）；第 05–06 组图与跨句统计使用脚本导出的全量汇总 CSV。</span>
     <span><b>口径｜</b>层号一基、Head 与 token 位置零基；每行对因果可见前缀的权重和为 1，未来位置为 0。句内视图只保留与原句相交的 45 个 token，保留原始权重、不重新归一化；完整输入视图含 system、user、assistant 模板及问题选项。14 头平均是逐格算术平均，不是单个真实头；不展示逐格最大值，以免把非概率分布当权重解读。</span>
     <span><b>阅读｜</b>顺序热力图统一为白→红：白＝零/低权重，红色越深权重越大。差值图用白中心发散色标：红＝A更大、蓝＝B更大。悬停读原始数值；第 01 组点击任意行可切换 Top-5 的查询 token。所有数值均为描述性统计。</span>
@@ -776,12 +879,12 @@ function renderExplore(){
     context:`${p.id} · 第${ex.layer}层 · ${ex.mode==='mean'?'14头平均':'Head '+ex.head}`});
   const headLabel=ex.mode==='mean'?'14 头平均':`Head ${ex.head}`;
   $('#exTitle').textContent=`${p.id} · 第${ex.layer}层 · ${headLabel}`;
-  $('#exSubtitle').textContent=`${ex.scope==='full'?'完整输入 100 token':'句内 45 token'} · 原始注意力权重 · 行＝Query，列＝Key`;
+  $('#exSubtitle').textContent=`${ex.scope==='full'?`完整输入 ${p.N} token`:`句内 ${p.sentencePositions.length} token`} · 原始注意力权重 · 行＝Query，列＝Key`;
   $('#exPill').textContent=ex.mode==='mean'?'14头平均 · 各层分别平均':'单头 · 原始权重';
   $('#exPill').className='pill'+(ex.mode==='mean'?' amber':'');
   $('#exNote').innerHTML=ex.scope==='full'
     ?'<b>完整输入：</b>含 system / user / assistant 模板、问题、选项、句末换行。深色空白主要为被因果遮罩的未来位置；悬停任意格读原始权重。'
-    :'<b>句内视图：</b>只保留与原句相交的 45 个 token；权重是完整 100-token 行中的原始值，<b>没有重新归一化</b>。句外模板 token 不在此图内。';
+    :`<b>句内视图：</b>只保留与原句相交的 ${p.sentencePositions.length} 个 token；权重是完整 ${p.N}-token 行中的原始值，<b>没有重新归一化</b>。句外模板 token 不在此图内。`;
   // Top5
   const loc=new Map(positions.map((p0,i)=>[p0,i]));
   const allowed=positions.filter(pos=>pos<=activePos);
@@ -1016,7 +1119,294 @@ async function boot(){
   initExplore();initCompare();initLayers();initHeads();initScatter();renderSink();
   $('#loader').classList.add('hide');
 }
-boot().catch(err=>{console.error(err);$('#loader').innerHTML='<div class="loader-title">页面初始化失败</div><div class="loader-sub">'+esc(err.message)+'</div>';});
+
+/* ============================================================================
+   DATA INGESTION · 本地解析脚本导出的 NPZ，或直接加载内置正式结果示例
+   ========================================================================== */
+const __DEFAULT_PROMPTS = DATA.prompts;
+const __DEFAULT_HEADS = DATA.heads;
+const __DEFAULT_META = {...DATA.meta};
+const __ORIG_FOOT_HTML = document.getElementById('pageFoot').innerHTML;
+DATA.isDemo = true;
+
+function le16(dv,o){return dv.getUint16(o,true);}
+function le32(dv,o){return dv.getUint32(o,true);}
+function zipDirectory(bytes){
+  const dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  let eo=-1;
+  for(let i=bytes.length-22;i>=Math.max(0,bytes.length-65557);i--){if(le32(dv,i)===0x06054b50){eo=i;break;}}
+  if(eo<0)throw new Error('不是有效的 ZIP/NPZ 文件');
+  const count=le16(dv,eo+10), cdOff=le32(dv,eo+16);
+  const td=new TextDecoder('utf-8');const entries={};let p=cdOff;
+  for(let n=0;n<count;n++){
+    if(le32(dv,p)!==0x02014b50)throw new Error('ZIP 中央目录格式异常');
+    const method=le16(dv,p+10), cs=le32(dv,p+20), us=le32(dv,p+24), nl=le16(dv,p+28), el=le16(dv,p+30), cl=le16(dv,p+32), lo=le32(dv,p+42);
+    const name=td.decode(bytes.subarray(p+46,p+46+nl));entries[name]={method,cs,us,lo};p+=46+nl+el+cl;
+  }
+  return entries;
+}
+async function inflateRaw(u8){
+  if(typeof DecompressionStream==='undefined')throw new Error('当前浏览器不支持 DecompressionStream，请用新版 Chrome / Edge');
+  const ds=new DecompressionStream('deflate-raw');
+  const ab=await new Response(new Blob([u8]).stream().pipeThrough(ds)).arrayBuffer();
+  return new Uint8Array(ab);
+}
+async function zipRead(bytes,entries,name){
+  const e=entries[name];if(!e)return null;
+  const dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  if(le32(dv,e.lo)!==0x04034b50)throw new Error('ZIP 本地头异常：'+name);
+  const nl=le16(dv,e.lo+26),el=le16(dv,e.lo+28),start=e.lo+30+nl+el;
+  const raw=bytes.subarray(start,start+e.cs);
+  if(e.method===0)return raw.slice();
+  if(e.method===8)return await inflateRaw(raw);
+  throw new Error('不支持的 ZIP 压缩方法 '+e.method);
+}
+function parseNpy(bytes){
+  for(let i=0;i<6;i++)if(bytes[i]!==[0x93,0x4e,0x55,0x4d,0x50,0x59][i])throw new Error('不是有效的 .npy');
+  const major=bytes[6];const dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  let hl,hs;
+  if(major===1){hl=dv.getUint16(8,true);hs=10;}else{hl=dv.getUint32(8,true);hs=12;}
+  const head=new TextDecoder('ascii').decode(bytes.subarray(hs,hs+hl));
+  const descr=(head.match(/'descr'\s*:\s*'([^']+)'/)||[])[1];
+  const shapeStr=(head.match(/'shape'\s*:\s*\(([^)]*)\)/)||[])[1]||'';
+  const shape=shapeStr.split(',').map(s=>s.trim()).filter(Boolean).map(Number);
+  const fortran=/'fortran_order'\s*:\s*True/.test(head);
+  if(fortran)throw new Error('不支持 Fortran-order .npy');
+  const numel=shape.reduce((a,b)=>a*b,1),off=hs+hl,data=bytes.buffer.slice(bytes.byteOffset+off,bytes.byteOffset+bytes.byteLength);
+  let value;
+  const u=descr.match(/^([<>=|]?)U(\d+)$/);
+  if(u){
+    const width=Number(u[2]);const out=[];const dv2=new DataView(data);
+    for(let n=0;n<numel;n++){
+      let s='';for(let k=0;k<width;k++){const cp=dv2.getUint32((n*width+k)*4,true);if(cp!==0)s+=String.fromCodePoint(cp);}
+      out.push(s);
+    }
+    value=shape.length===0?out[0]:out;
+  }else{
+    const map={'<f4':Float32Array,'<f8':Float64Array,'<i4':Int32Array,'<i8':BigInt64Array,'<u4':Uint32Array,'<i2':Int16Array,'|u1':Uint8Array,'|i1':Int8Array};
+    const T=map[descr]||map[descr.replace('=','<').replace('>','<')];
+    if(!T)throw new Error('不支持的 dtype '+descr);
+    const arr=new T(data);
+    value=shape.length===0?(T===BigInt64Array?Number(arr[0]):arr[0]):arr;
+  }
+  return {value,shape,descr};
+}
+async function readNpz(buffer,needAttention){
+  const bytes=new Uint8Array(buffer);const entries=zipDirectory(bytes);
+  const names=Object.keys(entries).filter(n=>n.endsWith('.npy'));
+  async function get(base){
+    const name=names.find(n=>n===base+'.npy'||n.endsWith('/'+base+'.npy'));
+    if(!name)return null;
+    return parseNpy(await zipRead(bytes,entries,name));
+  }
+  const out={};
+  for(const k of ['token_text','sentence_positions','pronoun_positions','xiaoming_positions','xiaohong_positions','option_xiaoming_positions','option_xiaohong_positions','id','pronoun','name_order','option_order','sentence','scene']){
+    const r=await get(k);if(r)out[k]=r.value;
+  }
+  if(needAttention){const r=await get('attention');if(!r)throw new Error('NPZ 缺少 attention 数组');out.attention=r.value;out.attentionShape=r.shape;}
+  return out;
+}
+function arrayify(x){if(x==null)return [];return Array.isArray(x)||ArrayBuffer.isView(x)?Array.from(x):[x];}
+function ints(x){return arrayify(x).map(v=>Number(v)).filter(v=>Number.isFinite(v));}
+function promptFromMeta(m,filename){
+  const tokens=arrayify(m.token_text).map(String);
+  if(!tokens.length)throw new Error('缺少 token_text');
+  const N=tokens.length;
+  let sentencePositions=ints(m.sentence_positions);
+  if(!sentencePositions.length)sentencePositions=Array.from({length:N},(_,i)=>i);
+  sentencePositions=sentencePositions.filter(i=>i>=0&&i<N);
+  let pronounPositions=ints(m.pronoun_positions);
+  if(!pronounPositions.length)pronounPositions=[sentencePositions[Math.max(0,sentencePositions.length-1)]??0];
+  const q=pronounPositions[0];
+  return {
+    id:String(m.id||filename.replace(/\.npz$/i,'')),
+    sentence:String(m.sentence||''),pronoun:String(m.pronoun||tokens[q]||''),
+    nameOrder:String(m.name_order||''),optionOrder:String(m.option_order||''),
+    tokens,sentencePositions,pronounPositions,
+    xiaomingPositions:ints(m.xiaoming_positions),xiaohongPositions:ints(m.xiaohong_positions),
+    optionXiaomingPositions:ints(m.option_xiaoming_positions),optionXiaohongPositions:ints(m.option_xiaohong_positions),
+    N,layers:24,heads:14,_file:filename?null:null
+  };
+}
+function quantizeAttention(a,N){
+  const expect=24*14*N*N;
+  if(a.length!==expect)throw new Error(`attention 长度异常：期望 ${expect}，实际 ${a.length}`);
+  const q=new Uint16Array(expect);
+  for(let i=0;i<expect;i++){const v=a[i];q[i]=Number.isFinite(v)?Math.round(Math.sqrt(Math.min(1,Math.max(0,v)))*65535):0;}
+  return q;
+}
+const __decodedDefault = decodePrompt;
+decodePrompt = async function(p){
+  if(cache[p.id])return cache[p.id];
+  if(p._file){
+    const m=await readNpz(await p._file.arrayBuffer(),true);
+    const q=quantizeAttention(m.attention,p.N);const rec={q,id:p.id};cache[p.id]=rec;return rec;
+  }
+  return await __decodedDefault(p);
+};
+function setLoader(on,title,sub){
+  const l=$('#loader');
+  if(on){l.classList.remove('hide');if(title)l.querySelector('.loader-title').textContent=title;if(sub)l.querySelector('.loader-sub').textContent=sub||'';}
+  else l.classList.add('hide');
+}
+function rebuildPromptIndex(){
+  Object.keys(promptById).forEach(k=>delete promptById[k]);
+  DATA.prompts.forEach(p=>{promptById[p.id]=p;});
+}
+function parseScatterCsv(text){
+  const lines=text.replace(/^\uFEFF/,'').trim().split(/\r?\n/);if(lines.length<2)return [];
+  const hdr=lines[0].split(',').map(s=>s.trim());const out=[];
+  for(let i=1;i<lines.length;i++){
+    if(!lines[i].trim())continue;const cells=lines[i].split(',');const r={};hdr.forEach((h,j)=>r[h]=(cells[j]??'').trim());
+    const num=k=>Number(r[k]);const o={layer:num('layer_1_based'),head:num('head_0_based'),n:num('n_prompts'),distance:num('mean_distance'),entropy:num('mean_entropy_bits'),normEntropy:num('mean_normalized_entropy'),peak:num('mean_peak'),firstKey:num('first_key_mean_excl_q0')};
+    if(Number.isFinite(o.layer)&&Number.isFinite(o.distance))out.push(o);
+  }
+  return out;
+}
+function updateHeadStats(){
+  const hs=$('#headStats');if(!hs)return;
+  const n=DATA.prompts.length;
+  hs.innerHTML=`<div class="head-stat"><div class="n">24 × 14</div><div class="l">层 × 查询头</div></div><div class="head-stat"><div class="n">${n} 个矩阵</div><div class="l">${DATA.isDemo?'4 个核心 prompt · 96 提示':'本次上传的可交互 prompt'}</div></div><div class="head-stat"><div class="n">${DATA.heads.length?DATA.heads.length+' 头':'未含汇总'}</div><div class="l">${DATA.isDemo?'全量层头指标':'head_scatter.csv'}</div></div>`;
+}
+function syncTabs(){
+  const disabled=new Set();
+  if(DATA.prompts.length<2)disabled.add('compare');
+  if(!DATA.heads.length){disabled.add('scatter');disabled.add('sink');}
+  $$('.tab').forEach(b=>{b.disabled=disabled.has(b.dataset.view);});
+  const cur=$('.tab.active')?.dataset.view||'explore';
+  if(disabled.has(cur))$$('.tab').find(b=>b.dataset.view==='explore').click();
+}
+function resetControlsForData(){
+  const p0=DATA.prompts[0];if(!p0)return;
+  const layer0=Math.min(12,p0.layers),head0=Math.min(2,p0.heads-1);
+  // Explorer
+  ex.pid=p0.id;ex.layer=layer0;ex.head=head0;ex.mode='single';ex.scope='sentence';ex.query=p0.pronounPositions[0]??p0.sentencePositions[0]??0;
+  fillPromptSelect($('#exPrompt'));$('#exPrompt').value=ex.pid;
+  $('#exLayer').max=p0.layers;$('#exLayer').value=ex.layer;$('#exLayerText').textContent='第 '+ex.layer+' 层';
+  $('#exHead').innerHTML=Array.from({length:p0.heads},(_,i)=>`<option value="${i}">Head ${i}</option>`).join('');$('#exHead').value=ex.head;$('#exHead').disabled=false;
+  $$('#exMode button').forEach(b=>b.classList.toggle('on',b.dataset.v==='single'));
+  $$('#exScope button').forEach((b,i)=>{b.classList.toggle('on',i===0);if(i===0)b.textContent=`句内 ${p0.sentencePositions.length} token`;else b.textContent=`完整输入 ${p0.N} token`;});
+  $('#exQuick').style.display=(p0.layers===24&&p0.heads===14)?'':'none';
+  // Compare
+  const opts=$('#cmpPair');
+  if(DATA.isDemo){
+    opts.innerHTML='<option value="F01a|F02a">F01a 他 ↔ F02a 她 · 小明在前（MH）</option><option value="F03a|F04a">F03a 他 ↔ F04a 她 · 小红在前（HM）</option>';
+    cmp.pair='F01a|F02a';
+  }else{
+    const pairs=[];for(let i=0;i<DATA.prompts.length-1;i++){const a=DATA.prompts[i],b=DATA.prompts[i+1];if(a.N===b.N&&a.sentencePositions.length===b.sentencePositions.length)pairs.push([a,b]);}
+    opts.innerHTML=pairs.slice(0,64).map(([a,b])=>`<option value="${esc(a.id)}|${esc(b.id)}">${esc(a.id)}「${esc(a.pronoun)}」 ↔ ${esc(b.id)}「${esc(b.pronoun)}」</option>`).join('');
+    cmp.pair=pairs.length?a.pid||(pairs[0][0].id+'|'+pairs[0][1].id):'';
+    if(pairs.length)cmp.pair=pairs[0][0].id+'|'+pairs[0][1].id;
+  }
+  cmp.layer=layer0;cmp.mode='single';cmp.head=head0;$('#cmpLayer').max=p0.layers;$('#cmpLayer').value=layer0;$('#cmpLayerText').textContent='第 '+layer0+' 层';
+  $('#cmpHead').innerHTML=Array.from({length:p0.heads},(_,i)=>`<option value="${i}">Head ${i}</option>`).join('');$('#cmpHead').value=head0;$('#cmpHead').disabled=false;
+  $$('#cmpMode button').forEach(b=>b.classList.toggle('on',b.dataset.v==='single'));
+  // Layers
+  ly.pid=p0.id;ly.mode='mean';ly.head=head0;fillPromptSelect($('#lyPrompt'));$('#lyPrompt').value=p0.id;$('#lyHead').innerHTML=Array.from({length:p0.heads},(_,i)=>`<option value="${i}">Head ${i}</option>`).join('');$('#lyHead').value=head0;$('#lyHead').disabled=true;$$('#lyMode button').forEach(b=>b.classList.toggle('on',b.dataset.v==='mean'));
+  // Heads
+  hd.pid=p0.id;hd.layer=layer0;hd.scope='sentence';fillPromptSelect($('#hdPrompt'));$('#hdPrompt').value=p0.id;$('#hdLayer').max=p0.layers;$('#hdLayer').value=layer0;$('#hdLayerText').textContent='第 '+layer0+' 层';$$('#hdScope button').forEach((b,i)=>{b.classList.toggle('on',i===0);b.textContent=i===0?`句内 ${p0.sentencePositions.length} token`:`完整输入 ${p0.N} token`;});
+  updateHeadStats();syncTabs();
+}
+
+// wrappers: lazily decode uploaded prompts (on-demand, no huge permanent raw cache)
+const __oldRenderExplore=renderExplore;
+renderExplore=function(){if(!promptById[ex.pid])return;if(!cache[ex.pid]){setLoader(true,'正在解码矩阵',ex.pid+' · 仅本机内存');decodePrompt(promptById[ex.pid]).then(()=>{setLoader(false);__oldRenderExplore();}).catch(showFatal);return;}__oldRenderExplore();};
+const __oldRenderCompare=renderCompare;
+renderCompare=function(){const ids=(cmp.pair||'').split('|');if(ids.length<2||!promptById[ids[0]]||!promptById[ids[1]])return;const miss=ids.filter(id=>!cache[id]);if(miss.length){Promise.all(miss.map(id=>decodePrompt(promptById[id]))).then(()=>__oldRenderCompare()).catch(showFatal);return;}__oldRenderCompare();};
+const __oldRenderLayers=renderLayers;
+renderLayers=function(){if(!promptById[ly.pid])return;if(!cache[ly.pid]){decodePrompt(promptById[ly.pid]).then(()=>__oldRenderLayers()).catch(showFatal);return;}__oldRenderLayers();};
+const __oldRenderHeads=renderHeads;
+renderHeads=function(){if(!promptById[hd.pid])return;if(!cache[hd.pid]){decodePrompt(promptById[hd.pid]).then(()=>__oldRenderHeads()).catch(showFatal);return;}__oldRenderHeads();};
+const __oldRenderScatter=renderScatter;
+renderScatter=function(){
+  if(!DATA.heads.length){const svg=$('#headScatter');svg.innerHTML='<text x="510" y="300" text-anchor="middle" font-size="22" fill="#8391a1">本次上传只包含单个矩阵，没有跨提示汇总的 head_scatter.csv</text><text x="510" y="338" text-anchor="middle" font-size="16" fill="#9aa6b4">上传整个结果文件夹即可启用散点与 Sink 视图</text>';const card=$('#scatterPick');card.querySelector('.pick-name').textContent='—';card.querySelectorAll('.pick-grid b').forEach(b=>b.textContent='—');return;}
+  __oldRenderScatter();
+};
+const __oldRenderSink=renderSink;
+renderSink=function(){
+  if(!DATA.heads.length){const c=$('#sinkCanvas');c.width=1050;c.height=728;const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,1050,728);ctx.fillStyle='#8391a1';ctx.font='22px "Microsoft YaHei UI","Microsoft YaHei",sans-serif';ctx.textAlign='center';ctx.fillText('本次上传未包含 head_scatter.csv',525,330);ctx.font='16px "Microsoft YaHei UI","Microsoft YaHei",sans-serif';ctx.fillStyle='#9aa6b4';ctx.fillText('上传整个结果文件夹即可生成 24×14 的 Sink 圆点网格',525,369);$('#sinkList').innerHTML='';$('#sinkStats').innerHTML='';return;}
+  __oldRenderSink();
+};
+
+function showFatal(err){console.error(err);setLoader(false);$('#landingError').style.display='block';$('#landingError').textContent='载入失败：'+(err&&err.message?err.message:String(err));$('#landingMsg').style.display='none';document.body.classList.add('landing');}
+function hideLandingMessages(){$('#landingError').style.display='none';$('#landingMsg').style.display='none';}
+
+async function applyDataset(newPrompts,newHeads,label,isDemo){
+  Object.keys(cache).forEach(k=>delete cache[k]);
+  DATA.prompts=newPrompts;DATA.heads=newHeads;DATA.isDemo=!!isDemo;
+  DATA.meta={...__DEFAULT_META,nPrompts:isDemo?96:(newHeads[0]?.n||newPrompts.length),nBase:isDemo?48:newPrompts.length};
+  rebuildPromptIndex();
+  resetControlsForData();
+  const need=[];const p0=DATA.prompts[0];need.push(p0);
+  if(DATA.prompts.length>1)need.push(DATA.prompts[1]);
+  await Promise.all(need.map(p=>decodePrompt(p)));
+  $$('.tab').forEach(b=>{if(!b.disabled)b.classList.toggle('active',b.dataset.view==='explore');});
+  $$('.view').forEach(v=>v.classList.toggle('active',v.id==='view-explore'));
+  renderExplore();if(DATA.prompts.length>1&&!$('.tab[data-view="compare"]').disabled)renderCompare();
+  renderLayers();renderHeads();renderScatter();renderSink();
+  document.body.classList.remove('landing');window.scrollTo(0,0);
+  $('#exViewNote').innerHTML=isDemo?'交互矩阵：F01a–F04a 四个核心对照 prompt<br>全量统计见第 03–06 组图':`本次上传：<b>${DATA.prompts.length}</b> 个矩阵${DATA.heads.length?' · '+DATA.heads.length+' 个层头汇总':''}<br>${DATA.heads.length?'散点与 Sink 已更新':'未含 head_scatter.csv，散点与 Sink 暂不可用'}`;
+  $('#cmpNote').innerHTML=isDemo?'仅对除代词外逐 token 对齐的输入作差<br>句内 45 token · 原始值不重新归一化':`仅对逐 token 对齐的输入作差<br>句内 ${p0.sentencePositions.length} token · 原始值不重新归一化`;
+  $('#layersNote').innerHTML=isDemo?'每幅为句内 45 × 45 的原始子矩阵<br>句外模板 token 不在图内，也未重新归一化':`每幅为句内 ${p0.sentencePositions.length} × ${p0.sentencePositions.length} 的原始子矩阵<br>句外模板 token 不在图内，也未重新归一化`;
+  $('#pageFoot').innerHTML=isDemo?__ORIG_FOOT_HTML:'<span><b>数据｜</b>当前页面由浏览器本地解析你上传的 NPZ 文件生成，文件不会上传到服务器。必需字段：attention[24,14,N,N]（NPZ float32）与 token_text；位置、代词等数组自动读取。</span><span><b>口径｜</b>颜色与圆点大小表示原始注意力权重；层号一基、Head与token位置零基。若上传整个结果文件夹并含 head_scatter.csv，第05–06组图同步显示该汇总。</span><span><b>阅读｜</b>悬停读权重；第01组点击任意行切换Top-5查询token。所有数值均为描述性统计。</span>';
+  window.__ATLAS_DATASET__={label,prompts:DATA.prompts.length,heads:DATA.heads.length,isDemo:!!isDemo};
+}
+async function loadDefaultDataset(){
+  hideLandingMessages();setLoader(true,'正在载入默认示例','正式结果 · 4 个核心 prompt · 336 个头');
+  try{await applyDataset(__DEFAULT_PROMPTS.slice(),__DEFAULT_HEADS.slice(),'默认测试结果示例（我们的数据）',true);}
+  catch(e){showFatal(e);}
+  finally{setLoader(false);}
+}
+async function ingestFiles(fileList){
+  hideLandingMessages();
+  const all=Array.from(fileList||[]);
+  const npzs=all.filter(f=>/\.npz$/i.test(f.name)).sort((a,b)=>(a.webkitRelativePath||a.name).localeCompare(b.webkitRelativePath||b.name));
+  const csvs=all.filter(f=>/\.csv$/i.test(f.name));
+  if(!npzs.length)throw new Error('没有找到 .npz 注意力矩阵文件。请选择脚本导出的 matrices/*.npz，或整个结果文件夹。');
+  setLoader(true,'正在读取测试结果',`发现 ${npzs.length} 个 NPZ 矩阵`);
+  const prompts=[];
+  for(let i=0;i<npzs.length;i++){
+    const f=npzs[i];$('#loader .loader-sub').textContent=`${i+1} / ${npzs.length} · ${f.name}`;
+    try{
+      const meta=await readNpz(await f.arrayBuffer(),false);
+      const p=promptFromMeta(meta,f.name);p._file=f;
+      // stable unique id in case two folders repeat names
+      let id=p.id,k=2;while(prompts.some(x=>x.id===id))id=p.id+'__'+(k++);p.id=id;
+      prompts.push(p);
+    }catch(e){throw new Error(f.name+'：'+e.message);}
+  }
+  let heads=[];const hs=csvs.find(f=>f.name.toLowerCase()==='head_scatter.csv');
+  if(hs){try{heads=parseScatterCsv(await hs.text());}catch(e){heads=[];}}
+  $('#loader .loader-sub').textContent='正在建立交互视图…';
+  await applyDataset(prompts,heads,all.length+' 个文件',false);
+  $('#landingMsg').style.display='block';$('#landingMsg').textContent=`已载入 ${prompts.length} 个矩阵${heads.length?'，并读取 '+heads.length+' 个层头汇总':''}。`;
+}
+async function safeIngest(files){
+  try{setLoader(true,'正在解析测试结果','全部在浏览器本地完成');await ingestFiles(files);}
+  catch(e){console.error(e);showFatal(e);}
+  finally{setLoader(false);}
+}
+function setupLanding(){
+  document.body.classList.add('landing');
+  $('#loadSampleBtn').addEventListener('click',loadDefaultDataset);
+  $('#pickFilesBtn').addEventListener('click',()=>$('#fileInput').click());
+  $('#pickFolderBtn').addEventListener('click',()=>$('#folderInput').click());
+  $('#fileInput').addEventListener('change',e=>{const fs=e.target.files;if(fs&&fs.length)safeIngest(fs);e.target.value='';});
+  $('#folderInput').addEventListener('change',e=>{const fs=e.target.files;if(fs&&fs.length)safeIngest(fs);e.target.value='';});
+  $('#changeDataBtn').addEventListener('click',()=>{hideLandingMessages();document.body.classList.add('landing');window.scrollTo(0,0);});
+  const zone=$('#uploadZone');
+  ['dragenter','dragover'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();e.stopPropagation();zone.classList.add('drag');}));
+  ['dragleave','drop'].forEach(ev=>zone.addEventListener(ev,e=>{e.preventDefault();e.stopPropagation();zone.classList.remove('drag');}));
+  zone.addEventListener('drop',e=>{const fs=e.dataTransfer&&e.dataTransfer.files;if(fs&&fs.length)safeIngest(fs);});
+}
+async function bootV2(){
+  initGradients();initTabs();setupLanding();
+  await Promise.all(DATA.prompts.map(decodePrompt));
+  initExplore();initCompare();initLayers();initHeads();initScatter();renderSink();
+  setLoader(false);
+}
+
+bootV2().catch(function(err){showFatal(err);});
 </script>
 </body>
 </html>

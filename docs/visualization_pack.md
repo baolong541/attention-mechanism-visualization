@@ -1,25 +1,25 @@
 # 注意力可视化定稿包 V2（圆点矩阵 / corrplot 风格）
 
-本版参考所提供的相关性圆点矩阵图重做热力图：**白底、只画因果下三角、格点内用圆点表示权重；圆越大、颜色越深红，原始权重越大**。高权重点为深酒红，低权重接近白色。
+本版热力图采用圆点矩阵：**白底、只画因果下三角、格点内用圆点表示权重；圆越大、颜色越深红，原始权重越大**。高权重点为深酒红，低权重接近白色。
 
 - 非负注意力权重统一白→红，圆的大小和红色深浅同时编码权重。
-- 有符号差值 `A − B` 使用蓝—白—红发散色：红=A更大，蓝=B更大，白=0。
+- 有符号差值 `A − B` 使用蓝—白—红发散色：红 = A 更大，蓝 = B 更大，白 = 0。
 - `attention_atlas.html` 为白底圆点矩阵，层间、多头、对照、Sink 与 Top-5 同步更新。
-- `figures/` 为**带标注、对照和说明的完整版**（上一版简化版已回退，另备份在 `attention_circle_clean_backup/`）。
-- `animation/` 已同步为圆点矩阵风格的 24 层 GIF 与第12层 poster；旧方斑版动画仍在 `attention_final_pack/`。
+- `figures/` 为带标注、对照和说明的完整版。
+- `animation/` 为圆点矩阵风格的 24 层 GIF 与第 12 层 poster。
 
 ## 文件
 
-- `attention_atlas.html`：离线交互网页，六个视图；主矩阵为白底圆点下三角，悬停读原始权重，点击行切换 Top-5。
-- `figures/01_hero_F01a_L12_H02.png`：第12层 Head 2 的句内 45×45 圆点矩阵；右侧统一浅色结果卡只保留已选内容：小明 25.46% / 小红 2.97%、token 相加说明、8.58× 比值、句内可见权重和94.03%；下方保留35.20% / 45.59% / 78.3%与14头平均对照（小明5.27%、小红2.36%、48句均值与36/48句）。
-- `figures/02_pair_he_she_F01a_F02a_L12_H02.png`：A、B 与 A−B 三个圆点矩阵并排；下方为姓名合计变化及图注。
-- `figures/03_top5_F01a_L12_H02.png`：红色 Top-5 条形图；右侧为姓名合计和所有 token 说明。
-- `figures/04_multihead_F01a_L12_pronoun_rows.png`：同层 Head 2/3/4 与 14 头平均的圆点矩阵小倍图，含方向一致句数与底部读图要点。
-- `figures/05_head_scatter_distance_entropy.png`：336 个层头的距离 × 熵散点，含层号色标、极值标注和读图卡片。
-- `figures/06_sink_24x14_heatmap.png`：24×14 层头圆点网格，含 Top-8 层头列表与阈值计数。
-- `records/`：全336层头筛选表、入选规则、原始矩阵质检、文件哈希。
-- `animation/layers_H02_F01a_F02a_24layers.gif`：1600×900、24帧循环；白底圆点矩阵，固定 Head 2 逐层对比 F01a/F02a，共用 0–0.5 白→红圆点色标。
-- `animation/layers_H02_F01a_F02a_poster_L12.png`：第12层静态 poster，用于不支持GIF时的兜底。
+- `results/attention_atlas.html`：离线交互网页，六个视图；主矩阵为白底圆点下三角，悬停读原始权重，点击行切换 Top-5。
+- `results/figures/01_hero_F01a_L12_H02.png`：第 12 层 Head 2 的句内 45×45 圆点矩阵；右侧结果卡给出小明 25.46% / 小红 2.97%、token 相加说明、8.58× 比值、句内可见权重和 94.03%；下方保留 35.20% / 45.59% / 78.3% 与 14 头平均对照（小明 5.27%、小红 2.36%、48 句均值与 36/48 句）。
+- `results/figures/02_pair_he_she_F01a_F02a_L12_H02.png`：A、B 与 A−B 三个圆点矩阵并排；下方为姓名合计变化及图注。
+- `results/figures/03_top5_F01a_L12_H02.png`：红色 Top-5 条形图；右侧为姓名合计和所有 token 说明。
+- `results/figures/04_multihead_F01a_L12_pronoun_rows.png`：同层 Head 2/3/4 与 14 头平均的圆点矩阵小倍图，含方向一致句数与底部读图要点。
+- `results/figures/05_head_scatter_distance_entropy.png`：336 个层头的距离 × 熵散点，含层号色标、极值标注和读图卡片。
+- `results/figures/06_sink_24x14_heatmap.png`：24×14 层头圆点网格，含 Top-8 层头列表与阈值计数。
+- `results/records/`：全 336 层头筛选表、入选规则、原始矩阵质检、文件哈希。
+- `results/animation/layers_H02_F01a_F02a_24layers.gif`：1600×900、24 帧循环；白底圆点矩阵，固定 Head 2 逐层对比 F01a/F02a，共用 0–0.5 白→红圆点色标。
+- `results/animation/layers_H02_F01a_F02a_poster_L12.png`：第 12 层静态 poster，用于不支持 GIF 时的兜底。
 
 ## 读图
 
@@ -27,4 +27,13 @@
 
 ## 建议演示
 
-01 主图 → 02 他/她对照 → 04 多头对照 → 05 散点 → 06 Sink；03 作为 Top-5 数值与姓名合计的补充。交互页支持切句、切层、切头、14头平均、句内/完整输入和悬停读数。
+01 主图 → 02 他/她对照 → 04 多头对照 → 05 散点 → 06 Sink；03 作为 Top-5 数值与姓名合计的补充。交互页支持切句、切层、切头、14 头平均、句内/完整输入和悬停读数。
+
+## 网页数据导入
+
+首页为文件输入页，提供「加载默认示例数据」按钮（内置 F01a–F04a 与 336 头汇总）。
+
+- **单个或多个 `.npz`**：点击“选择 NPZ 文件”或拖入，浏览器本地解析 `attention[24,14,N,N]`、`token_text`、`pronoun_positions`、`sentence_positions` 及可选姓名位置；解析后直接进入热力图、Top-5、层间、多头视图。
+- **整个结果文件夹**：点击“选择结果文件夹”，自动读取其中 `matrices/*.npz`；若同时含 `head_scatter.csv`，还会更新头特征散点与 Attention Sink。
+- 仅单矩阵时，对照等需要多提示的视图会自动禁用并给出提示；可随时点“更换数据”返回首页。
+- 文件在浏览器内本地解析，不联网、不上传服务器。仅支持与脚本结果一致的 24 层 × 14 头 NPZ。

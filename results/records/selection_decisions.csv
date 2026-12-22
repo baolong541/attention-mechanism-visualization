@@ -1,0 +1,5 @@
+﻿asset,scope,layer_1_based,head_0_based,gold_higher_of_48,mean_gold_margin_pp,mean_gold_weight_pct,mean_names_total_pct,mean_distance_token,mean_normalized_entropy,first_key_mean_excl_q0_pct,selection_rule
+primary_exemplar,单头，跨48个基础句；代词行；24层×14头全扫描,12,2,48,24.8156,35.2015,45.5874,31.3734,0.38274,55.112236,48/48 同向的头中，平均正确姓名权重差最大（且姓名合计最高）
+opposite_contrast,单头，跨48个基础句；代词行；24层×14头全扫描,12,3,3,-10.3705,7.92,26.2104,33.9232,0.45851,57.756887,同层中明显偏向另一姓名、且仍分配大量权重给姓名的头
+multihead_contrast,单头，跨48个基础句；代词行；24层×14头全扫描,12,4,35,4.2644,15.6343,27.0042,24.8435,0.45395,44.214874,同层另一有较高姓名权重、但方向一致性居中的头
+extreme_sink,单头，跨48个基础句；代词行；完整提示汇总,12,13,0,0.0,0.0,0.0,51.2499,1e-05,99.999825,336个层头中 first_key_mean_excl_q0 最高

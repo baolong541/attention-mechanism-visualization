@@ -57,8 +57,9 @@
 │  │  layer_summary.csv、head_summary.csv、head_scatter.csv、alignment.csv、
 │  │  decision_probe.csv、model_answers.csv、pairs.csv、run_manifest.json
 │  ├─ figures/           6 张定稿图（热力图、对照、Top-5、多头、散点、Sink）
-│  ├─ animation/         24 层注意力 GIF
-│  └─ attention_atlas.html  离线交互网站（六个视图）
+│  ├─ animation/         24 层注意力 GIF 与静态 poster
+│  ├─ records/           层头筛选记录、原始矩阵质检与文件哈希
+│  └─ attention_atlas.html  离线交互网站（支持导入自己的 npz）
 ├─ docs/
 │  ├─ data_readme.md     数据口径与编号说明
 │  └─ visualization_pack.md  可视化包说明
@@ -107,7 +108,10 @@ python src/matrix_tools.py results_run F01a --layer 12 --head 2 --scope sentence
 ### 4. 打开交互网站
 
 直接用浏览器打开 `results/attention_atlas.html`（离线单文件，无需联网）。
-支持热力图 + Top-5、他/她对照、层间对比、多头对比、头特征散点、Attention Sink 六个视图。
+
+- 点击 **「加载默认示例数据 →」** 即可进入内置图谱（F01a–F04a 四个核心 prompt 与 336 个层头汇总），包含热力图 + Top-5、他/她对照、层间对比、多头对比、头特征散点、Attention Sink 六个视图；
+- 也可以点击 **「选择 NPZ 文件」** 导入自己跑出的 `.npz`，或选择包含 `matrices/` 的结果文件夹批量导入；若文件夹同时含 `head_scatter.csv`，散点与 Sink 视图会自动更新；
+- 文件只在浏览器本地解析，不上传服务器；仅支持与脚本一致的 24 层 × 14 头矩阵。
 
 ### 5. 极简示例
 

@@ -1,0 +1,49 @@
+{
+  "source": "results_formal/matrices/*.npz",
+  "prompts_checked": 96,
+  "observed_shapes": [
+    [
+      24,
+      14,
+      98,
+      98
+    ],
+    [
+      24,
+      14,
+      100,
+      100
+    ],
+    [
+      24,
+      14,
+      102,
+      102
+    ],
+    [
+      24,
+      14,
+      104,
+      104
+    ],
+    [
+      24,
+      14,
+      105,
+      105
+    ],
+    [
+      24,
+      14,
+      106,
+      106
+    ]
+  ],
+  "max_abs_row_sum_error": 6.556510925292969e-07,
+  "max_future_weight_after_causal_mask": 0.0,
+  "static_and_gif_numeric_source": "raw float32 attention from NPZ",
+  "interactive_html_numeric_source": "gzip+base64 embedded, sqrt-mapped uint16; reported max abs quantisation error ~1.55e-5",
+  "independent_base_sentences": 48,
+  "trial_prompts": 96,
+  "note": "a/b variants share the same pronoun-row attention; counts in static figures use the 48 base sentences. Scatter/sink use all 96 prompts as provided in head_scatter.csv."
+}
