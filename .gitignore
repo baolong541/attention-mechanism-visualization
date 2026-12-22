@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results_run/
+heatmaps/
+.mimosa/
+.venv/
+venv/
+.DS_Store
+*.log

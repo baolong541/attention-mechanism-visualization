@@ -1,0 +1,13 @@
+﻿query_kind,answer_correct,name_weights,valid_trials,example_ids
+pronoun,1,gold_higher,37,F01b F03b F04a F05b F07b F08a F09b F11b F12a F13b F15b F16a F17b F19b F20a F21b F23b F24a F25b F27b F28a F29b F31b F32a F33b F35b F36a F36b F37b F39b F40a F41b F43b F44a F45b F47b F48a
+pronoun,1,other_higher,12,F02a F06a F10a F14a F18a F22a F26a F30a F34a F38a F42a F46a
+pronoun,1,tie,0,
+pronoun,0,gold_higher,35,F01a F03a F04b F05a F07a F08b F09a F11a F12b F13a F15a F16b F17a F19a F20b F21a F23a F24b F25a F27a F28b F29a F31a F32b F33a F35a F37a F39a F40b F41a F43a F44b F45a F47a F48b
+pronoun,0,other_higher,12,F02b F06b F10b F14b F18b F22b F26b F30b F34b F38b F42b F46b
+pronoun,0,tie,0,
+final_prompt,1,gold_higher,25,F01b F04a F05b F08a F09b F12a F13b F16a F17b F20a F21b F24a F26a F27b F29b F32a F33b F36a F36b F37b F40a F41b F44a F45b F48a
+final_prompt,1,other_higher,24,F02a F03b F06a F07b F10a F11b F14a F15b F18a F19b F22a F23b F25b F28a F30a F31b F34a F35b F38a F39b F42a F43b F46a F47b
+final_prompt,1,tie,0,
+final_prompt,0,gold_higher,23,F01a F04b F05a F08b F09a F12b F13a F16b F17a F20b F21a F24b F26b F27a F29a F32b F33a F37a F40b F41a F44b F45a F48b
+final_prompt,0,other_higher,24,F02b F03a F06b F07a F10b F11a F14b F15a F18b F19a F22b F23a F25a F28b F30b F31a F34b F35a F38b F39a F42b F43a F46b F47a
+final_prompt,0,tie,0,
