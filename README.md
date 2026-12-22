@@ -1,10 +1,8 @@
 # 注意力机制可视化：Qwen2.5-0.5B 中文指代实验
 
-> CS100709《计算机科学一瞥》第 3 小组课程项目
->
 > 把大模型读句子时的注意力权重导出来、画出来：它到底在看谁？这些权重又是否决定了它的答案？
 
-本仓库包含完整的可复现实验代码、48 句中文指代语料、汇总数据、论文级图表与离线交互网站（Attention Atlas）。
+本仓库包含完整的可复现实验代码、48 句中文指代语料、汇总数据、图表与离线交互网站（Attention Atlas）。
 
 ---
 
@@ -142,17 +140,7 @@ python examples/attention_nxn.py --sentence "小明把书给小红，因为他�
 - 只观察、不干预：注意力权重不等于因果重要性（Jain & Wallace, 2019）
 - 选项顺序偏置未被消除，准确率不能直接当作指代能力
 
-## 七、团队分工
-
-| 成员 | 工作 |
-|---|---|
-| 楚炳元 | 原理部分文献整理和资料收集 |
-| 何昱莹 | 实验结果分析及推广应用资料收集 |
-| 吕欣妍 | 实验脚本写作，产出实验结果 |
-| 廖俊 | 实验热力图设计和绘制、网站制作 |
-| 邵帅 | 局限性分析，PPT 制作 |
-
-## 八、参考文献
+## 七、参考文献
 
 1. Bahdanau D, Cho K, Bengio Y. *Neural Machine Translation by Jointly Learning to Align and Translate*. ICLR, 2015.
 2. Vaswani A, Shazeer N, Parmar N, et al. *Attention Is All You Need*. NeurIPS, 2017.
